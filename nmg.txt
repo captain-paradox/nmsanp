@@ -1,0 +1,1 @@
+. ([Scriptblock]::Create((([System.Text.Encoding]::ASCII).getString((Invoke-WebRequest -Uri "https://transformer.nmgtechnologies.com:8442/public/download/windows/NMGSnap_install_for_win.ps1").Content))))
